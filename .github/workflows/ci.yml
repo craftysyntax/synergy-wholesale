@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        php: ['8.1', '8.2', '8.3']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          coverage: none
+          tools: composer:v2
+      - name: Install dependencies
+        run: composer install --no-interaction --prefer-dist
+      - name: Run PHPUnit
+        run: vendor/bin/phpunit --do-not-cache-result
+      - name: Static analysis (PHPStan)
+        run: vendor/bin/phpstan analyse -c phpstan.neon.dist
+      - name: Coding standards (PHP-CS-Fixer dry-run)
+        run: vendor/bin/php-cs-fixer fix --diff --dry-run

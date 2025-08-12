@@ -1,0 +1,7 @@
+.DS_Store
+/vendor/
+/.phpunit.cache/
+/.idea/
+/.vscode/
+composer.lock
+coverage/
