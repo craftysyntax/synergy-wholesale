@@ -1,5 +1,5 @@
 {
-    "name": "synergywholesale/sdk-php",
+    "name": "craftysyntax/synergy-wholesale",
     "description": "Unofficial PHP SDK for Synergy Wholesale API (domains, DNS, contacts, hosting).",
     "type": "library",
     "license": "MIT",

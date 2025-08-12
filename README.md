@@ -17,7 +17,7 @@ This package can be installed with Composer. Until it's published to Packagist, 
 Then require it:
 
 ```bash
-composer require synergywholesale/sdk-php:dev-main
+composer require craftysyntax/synergy-wholesale:dev-main
 ```
 
 ## Quick start

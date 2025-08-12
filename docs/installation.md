@@ -13,7 +13,7 @@ Until the package is published to Packagist, use a local path repository in your
 2. Require the package:
 
 ```bash
-composer require synergywholesale/sdk-php:dev-main
+composer require craftysyntax/synergy-wholesale:dev-main
 ```
 
 3. Autoload (Composer autoload will be generated automatically):
